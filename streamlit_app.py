@@ -7,7 +7,7 @@ import time
 # 页面设置
 # -----------------------------
 st.set_page_config(
-    page_title="鹿禾音乐歌库",
+    page_title="鹿禾RISE歌单",
     page_icon="🎵",
     layout="wide"
 )
@@ -35,12 +35,12 @@ CATEGORY_MAP = {
 # 标题
 # -----------------------------
 st.markdown(
-    "<h1 style='text-align:center;'>🎵 鹿禾音乐歌库</h1>",
+    "<h1 style='text-align:center;'>🎵 鹿禾RISE歌单</h1>",
     unsafe_allow_html=True
 )
 
 st.markdown(
-    "<h3 style='text-align:center;'>歌单搜索 / 今日盲盒</h3>",
+    "<h3 style='text-align:center;'>歌单搜索 / 盲盒点歌</h3>",
     unsafe_allow_html=True
 )
 
@@ -69,7 +69,7 @@ with col5:
     rock = st.button("🤘 摇滚", use_container_width=True)
 
 with col6:
-    blind = st.button("🎁 今日盲盒", use_container_width=True)
+    blind = st.button("🎲 盲盒点歌", use_container_width=True)
 
 st.divider()
 
